@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Cloud Accounting &amp; ERP Suite Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021" />
+      <stop offset="50%" stop-color="#111b36" />
+      <stop offset="100%" stop-color="#091526" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="90" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;130;90" dur="10s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="230" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="230;190;230" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Financial Flow Lines (Background) -->
+  <path d="M 0 250 Q 250 190 500 240 T 1000 210 T 1200 245" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" values="0;-36" dur="3s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 275 Q 300 230 600 265 T 1200 230" fill="none" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.3" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" values="0;28" dur="4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Animated Mini Ledger Bars on Right (Background) -->
+  <g opacity="0.35">
+    <rect x="980" y="190" width="16" height="60" rx="4" fill="#38bdf8">
+      <animate attributeName="height" values="60;95;60" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="190;155;190" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1008" y="160" width="16" height="90" rx="4" fill="#818cf8">
+      <animate attributeName="height" values="90;55;90" dur="2.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="160;195;160" dur="2.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1036" y="140" width="16" height="110" rx="4" fill="#34d399">
+      <animate attributeName="height" values="110;75;110" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="140;175;140" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1064" y="175" width="16" height="75" rx="4" fill="#38bdf8">
+      <animate attributeName="height" values="75;105;75" dur="3.0s" repeatCount="indefinite" />
+      <animate attributeName="y" values="175;145;175" dur="3.0s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Foreground Title & Subtitle Scrim -->
+  <rect x="64" y="54" width="840" height="212" rx="14" fill="#0b1021" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+
+  <!-- Foreground Text (Always on top) -->
+  <text x="96" y="112" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#38bdf8">CURATED FINANCIAL &amp; OPERATIONS DIRECTORY</text>
+  <text x="96" y="162" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="800" fill="#f8fafc">Awesome Cloud Accounting &amp; ERP Suite</text>
+  <text x="96" y="204" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">SaaS Platforms, Open-Source ERPs, Double-Entry Ledgers &amp; Billing Engines</text>
+
+  <!-- Feature Pills in Foreground -->
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">
+    <rect x="96" y="224" width="130" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="161" y="241" text-anchor="middle" fill="#e0f2fe">General Ledger</text>
+
+    <rect x="238" y="224" width="120" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-width="1" />
+    <text x="298" y="241" text-anchor="middle" fill="#e0e7ff">O2C &amp; P2P</text>
+
+    <rect x="370" y="224" width="145" height="26" rx="13" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+    <text x="442" y="241" text-anchor="middle" fill="#d1fae5">Open-Source ERP</text>
+  </g>
+
+  <!-- Top Accent Bar -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)" />
+</svg>

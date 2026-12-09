@@ -8,21 +8,14 @@
 
 <div align="center">
 
+![Awesome Cloud Accounting & ERP Suite Banner](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?aabel=Follow" /></a>
 
 </div>
 
@@ -153,3 +146,65 @@ Below is a detailed comparison of commercial Cloud Accounting and ERP Suites. Pl
 | **[Acumatica Cloud ERP](https://acumatica.com)** | **~$2B+ Est. Scale** (EQT Private Equity backed) | ☁️ Mid-market cloud ERP featuring consumption-based (unlimited user) licensing and industry editions for distribution, manufacturing & construction. | Financial management, distribution/WMS, manufacturing, field service, CRM | **Starts ~$1,500–$2,500/month** (billed annually; consumption-based with unlimited users) | **No permanent free tier**; partner-led personalized demo and sandbox evaluation |
 
 | **[FreshBooks](https://freshbooks.com)** | **$1B+ Valuation** ($130M+ raised, unicorn) | 🧾 Client-focused cloud accounting and invoicing software tailored for service businesses, agencies, and freelancers. | Double-entry accounting, time tracking, retainers, automated expense capture, reports | **$19/month** (Lite; $33 Plus; $60 Premium; frequent introductory discounts) | **No permanent free tier**; **30-day free trial** with full double-entry accounting access |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted, open-source ERP, double-entry accounting, invoicing, subscription billing, and plain-text ledger repositories — **sorted by GitHub star count (descending)**:
+
+| Repository | Stars | Category | Key Features & Stack |
+|:---|:---|:---|:---|
+| **[Odoo Community](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Full-Stack ERP | 🟣 Modular Python/PostgreSQL ERP covering accounting, CRM, inventory, MRP, e-commerce, and HR. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Full-Stack ERP | 📘 Batteries-included open-source ERP built on Frappe Framework with multi-currency GL, manufacturing, and payroll. |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | Personal & SMB Ledger | 🔥 Self-hosted double-entry financial manager with budgets, rules, recurring transactions, and REST API. |
+| **[Lago](https://github.com/getlago/lago)** | [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) | Metering & Billing | ⚡ Open-source usage-based billing, metering, and subscription invoicing alternative to Stripe Billing. |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | Invoicing & Payments | 🧾 Client invoicing, quotes, time-tracking, expenses, and multi-gateway payment collection. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | SME Accounting | 💼 Web-based double-entry accounting software for small businesses with client portals and app marketplace. |
+| **[Crater](https://github.com/crater-invoice/crater)** | [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) | Invoicing & Expenses | 📄 Open-source invoicing app for freelancers and small businesses built with Laravel, Vue, and Tailwind. |
+| **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** | [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | Modular ERP & CRM | 🧩 Lightweight PHP/MySQL ERP & CRM for SMBs covering invoicing, inventory, orders, and accounting. |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Plain-Text Accounting | 🌱 Double-entry bookkeeping from plain-text files with Python-based validation, querying, and Fava web UI. |
+| **[Kill Bill](https://github.com/killbill/killbill)** | [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) | Subscription Billing | 💳 Enterprise-grade open-source subscription billing and payment orchestration platform (Java). |
+| **[Frappe Books](https://github.com/frappe/books)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) | Desktop Accounting | 🖥️ Free, offline-first desktop double-entry accounting software for small businesses and freelancers. |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Plain-Text Accounting | 📊 Fast, reliable Haskell-based plain-text accounting tool with CLI, TUI, and web reporting. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | Core Accounting | 🏦 Modern open-source financial accounting software with double-entry GL, invoicing, and cashflow reports. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Programmable Ledger | 🔗 Immutable, programmable financial ledger engine for fintechs, marketplaces, and payment flows. |
+| **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** | [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) | Enterprise ERP | 🏛️ Apache-licensed enterprise automation suite with GL accounting, supply chain, manufacturing, and e-commerce. |
+| **[iDempiere](https://github.com/idempiere/idempiere)** | [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers) | Enterprise ERP | ⚙️ OSGi-based open-source ERP/CRM/SCM platform with multi-organization, multi-currency, and multi-accounting schema support. |
+| **[Tryton](https://github.com/tryton/tryton)** | [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) | Modular ERP | 🐍 Three-tier Python business application platform with modular accounting, invoicing, inventory, and MRP. |
+
+---
+
+## 📈 Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite&Date">
+  <img src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite&type=Date" alt="Star History Chart" />
+</a>
+
+---
+
+## 💖 Support
+
+If this curated directory helps you evaluate **Cloud Accounting**, **ERP Suites**, or **Open-Source Financial Ledgers**, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🔀 **Forking** or sharing it with your finance & engineering teams
+- 💬 Joining the [Discord community](https://discord.gg/jc4xtF58Ve)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Whether you want to add a new **SaaS ERP platform**, update **pricing / free-tier limits**, or submit an **open-source accounting repository**:
+1. Fork the repository
+2. Create a feature branch (`git checkout -b add-new-erp-tool`)
+3. Update `README.md` following the existing table format and sorting order
+4. Open a Pull Request
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free-tier limits, company valuations, and GitHub star counts are compiled from public sources and change over time. Always verify current pricing and licensing terms directly on each vendor's or project's official website before making procurement or architectural decisions.
