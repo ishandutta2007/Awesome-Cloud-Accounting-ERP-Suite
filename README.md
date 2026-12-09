@@ -154,7 +154,7 @@ Below is a detailed comparison of commercial Cloud Accounting and ERP Suites. Pl
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
-Self-hosted, open-source ERP, double-entry accounting, invoicing, subscription billing, and plain-text ledger repositories — **sorted by GitHub Stars_Count (descending)**:
+Self-hosted, open-source ERP, double-entry accounting, invoicing, subscription billing, and plain-text ledger repositories — **sorted by GitHub_Stars_Count (descending)**:
 
 | Repository | GitHub_Stars | Category | Key Features & Stack |
 |:---|:---|:---|:---|
@@ -205,4 +205,4 @@ Contributions are welcome! Whether you want to add a new **SaaS ERP platform**, 
 
 ## ⚖️ Disclaimer
 
-Pricing, free-tier limits, company valuations, and GitHub Stars_Counts are compiled from public sources and change over time. Always verify current pricing and licensing terms directly on each vendor's or project's official website before making procurement or architectural decisions.
+Pricing, free-tier limits, company valuations, and GitHub_Stars_Counts are compiled from public sources and change over time. Always verify current pricing and licensing terms directly on each vendor's or project's official website before making procurement or architectural decisions.
