@@ -178,19 +178,17 @@ Self-hosted, open-source ERP, double-entry accounting, invoicing, subscription b
 
 ---
 
-## 📈 Star History
-
-<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite&Date">
-  <img src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite&type=Date" alt="Star History Chart" />
-</a>
+## Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Accounting-ERP-Suite&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If this curated directory helps you evaluate **Cloud Accounting**, **ERP Suites**, or **Open-Source Financial Ledgers**, please consider:
+Thank you for visiting **Awesome Cloud Accounting & ERP Suite**! If this curated directory helps you evaluate **Cloud Accounting**, **ERP Suites**, or **Open-Source Financial Ledgers**, please consider:
 - ⭐ **Starring** this repository to help others discover it
 - 🔀 **Forking** or sharing it with your finance & engineering teams
+- ☕ **Buying a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 - 💬 Joining the [Discord community](https://discord.gg/jc4xtF58Ve)
 
 ---
